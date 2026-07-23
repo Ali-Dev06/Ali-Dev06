@@ -6,8 +6,6 @@ I'm a <b>Software Engineering student</b> (ILISI @ FST Mohammedia) based in Casa
 
 <p align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ali-Dev06&color=blue)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Zouhdi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-zouhdi-84a99a2a1/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ali.zouhdi06@gmail.com)
 

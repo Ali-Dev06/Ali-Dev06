@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Ali Zouhdi <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /></h1>
 
 <p align="center">
-I'm a <b>Software Engineering student</b> (ILISI @ FST Mohammedia) based in Casablanca, currently interning at Capgemini Engineering. I like understanding a stack end to end and I'm building toward a DevOps/DevSecOps specialization.
+I'm a <b>Software Engineering student</b> (ILISI @ FST Mohammedia) based in Casablanca. I like understanding a stack end to end and I'm building toward a DevOps/DevSecOps specialization.
 </p>
 
 <p align="center">

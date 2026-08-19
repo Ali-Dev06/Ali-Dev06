@@ -81,6 +81,5 @@ I'm a <b>Software Engineering student</b> (ILISI @ FST Mohammedia) based in Casa
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=Ali-Dev06&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
-![](https://streak-stats.demolab.com/?user=Ali-Dev06&theme=dark&hide_border=false)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ali-Dev06&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
